@@ -7,7 +7,7 @@ const channelAvailability = {
 const homebrewAvailable = true;
 const oraclesAvailable = true;
 export const AOS_RELEASE = {
-  version: '2026.9.2',
+  version: '2026.10.1',
   status: 'released',
   available: channelAvailability.stable,
   defaultChannel: 'stable',
