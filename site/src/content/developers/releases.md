@@ -65,7 +65,7 @@ channel metadata stops installation; it never falls back to another channel.
 
 ## Supported targets
 
-The 2026.9.2 artifact matrix contains six targets: x86_64 and aarch64 for macOS,
+The 2026.10.1 artifact matrix contains six targets: x86_64 and aarch64 for macOS,
 Linux GNU, and Linux musl. Windows is not shipped in this release. A target is
 supported only when the product CLI, daemon, IPC, installer, state paths, and
 end-to-end smoke tests pass on it. Cross-compiling a binary is not enough to
